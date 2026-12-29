@@ -1,0 +1,12 @@
+{
+  "segments": [
+    {"id":"oficina-demo","cidr":"192.0.2.0/26","gateway":"192.0.2.1","dns":["203.0.113.53"]},
+    {"id":"operacao-demo","cidr":"192.0.2.64/26","gateway":"192.0.2.65","dns":["203.0.113.53"]}
+  ],
+  "dns_records":{"portal.example":["198.51.100.12"]},
+  "endpoints":[
+    {"id":"terminal-a","segment":"oficina-demo","ip":"192.0.2.10","interface":"192.0.2.10/26","gateway":"192.0.2.1","dns":["203.0.113.53"],"mode":"dhcp","lease":{"ip":"192.0.2.10","gateway":"192.0.2.1"},"dns_answer":{"name":"portal.example","answers":["198.51.100.12"]}},
+    {"id":"terminal-b","segment":"oficina-demo","ip":"192.0.2.10","interface":"192.0.2.10/25","gateway":"192.0.2.65","dns":["203.0.113.54"],"mode":"dhcp","lease":{"ip":"192.0.2.11","gateway":"192.0.2.1"},"dns_answer":{"name":"portal.example","answers":["198.51.100.13"]}},
+    {"id":"terminal-c","segment":"operacao-demo","ip":"192.0.2.75","interface":"192.0.2.75/26","gateway":"192.0.2.1","dns":["203.0.113.53"],"mode":"static"}
+  ]
+}
